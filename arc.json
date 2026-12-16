@@ -1,7 +1,7 @@
 {
-    "versionCode":  3,
-    "versionName":  "0.2.1",
-    "apk":  "https://github.com/dragondestinylt-arch/app-updates/releases/download/arc-0.2.1/arc-0.2.1.apk",
-    "sha256":  "a6216936cdd02e3da0daa4444d3401b7d17d5fb7c3faab09d6d3af0eae8c13df",
-    "notes":  "The Needs page from Tend, and this update button."
+    "versionCode":  4,
+    "versionName":  "0.2.2",
+    "apk":  "https://github.com/dragondestinylt-arch/app-updates/releases/download/arc-0.2.2/arc-0.2.2.apk",
+    "sha256":  "1760af587e653b9434e30226dbaecdeb172f863b932686419ee1ae5e8028a294",
+    "notes":  "The Needs page is gone; everything else stays the same."
 }
