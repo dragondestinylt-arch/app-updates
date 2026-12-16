@@ -1,7 +1,0 @@
-{
-    "versionCode":  7,
-    "versionName":  "0.4.2",
-    "apk":  "https://github.com/dragondestinylt-arch/app-updates/releases/download/tend-0.4.2/tend-0.4.2.apk",
-    "sha256":  "3837bab4e3c68479555d766089aff5d696fbc938594a2890326011155a480b0b",
-    "notes":  "Workouts now fill the Movement bar properly, and the Week tab shows your workouts with active minutes and calories."
-}
