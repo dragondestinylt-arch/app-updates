@@ -1,7 +1,7 @@
 {
-    "versionCode":  4,
-    "versionName":  "0.2.2",
-    "apk":  "https://github.com/dragondestinylt-arch/app-updates/releases/download/arc-0.2.2/arc-0.2.2.apk",
-    "sha256":  "1760af587e653b9434e30226dbaecdeb172f863b932686419ee1ae5e8028a294",
-    "notes":  "The Needs page is gone; everything else stays the same."
+    "versionCode":  5,
+    "versionName":  "0.2.3",
+    "apk":  "https://github.com/dragondestinylt-arch/app-updates/releases/download/arc-0.2.3/arc-0.2.3.apk",
+    "sha256":  "91b2b5fd5684d4be95605bdefb1c4bfd57bcce1966e1fe16cc92481ab2bc1996",
+    "notes":  "Weather for several cities (the default shows first), and your phone\u0027s own widgets on the Today page."
 }
